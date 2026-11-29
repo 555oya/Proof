@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Proof</string>
+
+    <!-- Habit list -->
+    <string name="habit_list_title">My habits</string>
+    <string name="habit_list_empty_title">No habits yet</string>
+    <string name="habit_list_empty_subtitle">Tap + to create your first one.\nAll photos stay on this phone.</string>
+    <string name="habit_list_pro">Pro</string>
+    <string name="habit_list_create">Create</string>
+    <string name="habit_list_edit">Edit</string>
+    <string name="habit_list_delete">Delete</string>
+
+    <!-- Schedule summary -->
+    <string name="schedule_off">Reminders off</string>
+    <string name="schedule_interval">Every %1$d h (%2$d:00–%3$d:00)</string>
+
+    <!-- Create / edit dialog -->
+    <string name="dialog_new_habit">New habit</string>
+    <string name="dialog_edit_habit">Edit habit</string>
+    <string name="dialog_name_label">Name</string>
+    <string name="dialog_reminders_label">Reminders</string>
+    <string name="dialog_mode_times">Times</string>
+    <string name="dialog_mode_interval">Interval</string>
+    <string name="dialog_mode_off">Off</string>
+    <string name="dialog_times_hint">Several times a day</string>
+    <string name="dialog_add_time">Add time</string>
+    <string name="dialog_interval_every">Every</string>
+    <string name="dialog_interval_hours">hours</string>
+    <string name="dialog_active_from">Active from</string>
+    <string name="dialog_active_to">to</string>
+    <string name="dialog_hour_label">hour</string>
+    <string name="dialog_off_hint">Reminders are disabled</string>
+    <string name="dialog_save">Save</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_delete_time">Delete</string>
+
+    <!-- Limit dialog -->
+    <string name="limit_title">Free version limit</string>
+    <string name="limit_message">The free version allows up to 2 habits. Upgrade to Pro to remove the limit.</string>
+    <string name="limit_go_pro">Go Pro</string>
+    <string name="limit_later">Later</string>
+
+    <!-- Delete confirmation -->
+    <string name="delete_title">Delete habit?</string>
+    <string name="delete_message">“%1$s” and all its photos will be deleted from this phone permanently.</string>
+    <string name="delete_confirm">Delete</string>
+    <string name="delete_cancel">Cancel</string>
+
+    <!-- Habit detail -->
+    <string name="detail_add_photo">Add photo</string>
+    <string name="detail_add_another">Another photo (today: %1$d)</string>
+    <string name="detail_empty_title">Your photos will appear here.</string>
+    <string name="detail_empty_subtitle">Tap “Add photo” to take the first one.</string>
+    <string name="detail_today_none">No photos today yet</string>
+    <string name="detail_today_count">Today: %1$d photos</string>
+    <string name="detail_delete_photo">Delete photo</string>
+
+    <!-- Camera -->
+    <string name="camera_permission_title">Camera access required</string>
+    <string name="camera_permission_grant">Allow</string>
+    <string name="camera_note_hint">Short note (optional)</string>
+    <string name="camera_retake">Retake</string>
+    <string name="camera_save">Save</string>
+    <string name="camera_close">Close</string>
+
+    <!-- Paywall -->
+    <string name="paywall_title">Remove the limit</string>
+    <string name="paywall_bullets">• Unlimited habits\n• Your photos stay on your phone\n• No ads, no tracking</string>
+    <string name="paywall_subscribe">Pro subscription (monthly)</string>
+    <string name="paywall_lifetime">Buy lifetime</string>
+    <string name="paywall_footer">Payment is handled by Google Play. The app has no internet access and never sends your data anywhere.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Reminders</string>
+    <string name="notif_title">Time for your habit</string>
+    <string name="notif_text">Don’t forget to take a photo: %1$s</string>
+
+    <string name="language_picker_title">Choose your language</string>
+    <string name="language_picker_subtitle">You can change it later in the app settings.</string>
+    <string name="language_picker_continue">Continue</string>
+    <string name="language_english">English</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_chinese">中文</string>
+</resources>

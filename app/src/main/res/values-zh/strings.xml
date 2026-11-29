@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Proof</string>
+
+    <string name="habit_list_title">我的习惯</string>
+    <string name="habit_list_empty_title">还没有习惯</string>
+    <string name="habit_list_empty_subtitle">点按 + 创建第一个。\n所有照片只保存在此手机上。</string>
+    <string name="habit_list_pro">Pro</string>
+    <string name="habit_list_create">创建</string>
+    <string name="habit_list_edit">编辑</string>
+    <string name="habit_list_delete">删除</string>
+
+    <string name="schedule_off">提醒已关闭</string>
+    <string name="schedule_interval">每 %1$d 小时（%2$d:00–%3$d:00）</string>
+
+    <string name="dialog_new_habit">新习惯</string>
+    <string name="dialog_edit_habit">编辑习惯</string>
+    <string name="dialog_name_label">名称</string>
+    <string name="dialog_reminders_label">提醒</string>
+    <string name="dialog_mode_times">时间</string>
+    <string name="dialog_mode_interval">间隔</string>
+    <string name="dialog_mode_off">关闭</string>
+    <string name="dialog_times_hint">每天多次</string>
+    <string name="dialog_add_time">添加时间</string>
+    <string name="dialog_interval_every">每</string>
+    <string name="dialog_interval_hours">小时</string>
+    <string name="dialog_active_from">生效时间</string>
+    <string name="dialog_active_to">至</string>
+    <string name="dialog_hour_label">小时</string>
+    <string name="dialog_off_hint">提醒已禁用</string>
+    <string name="dialog_save">保存</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="dialog_delete_time">删除</string>
+
+    <string name="limit_title">免费版限制</string>
+    <string name="limit_message">免费版最多可创建 2 个习惯。升级到 Pro 即可取消限制。</string>
+    <string name="limit_go_pro">升级 Pro</string>
+    <string name="limit_later">稍后</string>
+
+    <string name="delete_title">删除习惯？</string>
+    <string name="delete_message">“%1$s”及其所有照片将从本机永久删除。</string>
+    <string name="delete_confirm">删除</string>
+    <string name="delete_cancel">取消</string>
+
+    <string name="detail_add_photo">添加照片</string>
+    <string name="detail_add_another">再拍一张（今天：%1$d）</string>
+    <string name="detail_empty_title">您的照片将显示在这里。</string>
+    <string name="detail_empty_subtitle">点按“添加照片”拍摄第一张。</string>
+    <string name="detail_today_none">今天还没有照片</string>
+    <string name="detail_today_count">今天：%1$d 张照片</string>
+    <string name="detail_delete_photo">删除照片</string>
+
+    <string name="camera_permission_title">需要相机权限</string>
+    <string name="camera_permission_grant">允许</string>
+    <string name="camera_note_hint">简短备注（可选）</string>
+    <string name="camera_retake">重拍</string>
+    <string name="camera_save">保存</string>
+    <string name="camera_close">关闭</string>
+
+    <string name="paywall_title">取消限制</string>
+    <string name="paywall_bullets">• 无限习惯\n• 照片只保存在您的手机上\n• 无广告，无跟踪</string>
+    <string name="paywall_subscribe">Pro 订阅（每月）</string>
+    <string name="paywall_lifetime">永久购买</string>
+    <string name="paywall_footer">付款由 Google Play 处理。本应用没有互联网访问权限，绝不会将您的数据发送到任何地方。</string>
+
+    <string name="notif_channel_name">提醒</string>
+    <string name="notif_title">该做习惯了</string>
+    <string name="notif_text">别忘了拍照：%1$s</string>
+
+    <string name="language_picker_title">选择语言</string>
+    <string name="language_picker_subtitle">您稍后可以在应用设置中更改。</string>
+    <string name="language_picker_continue">继续</string>
+    <string name="language_english">English</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_chinese">中文</string>
+</resources>

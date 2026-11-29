@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Proof</string>
+
+    <string name="habit_list_title">Мои привычки</string>
+    <string name="habit_list_empty_title">Пока нет привычек</string>
+    <string name="habit_list_empty_subtitle">Нажмите + и создайте первую.\nВсе фото останутся только на этом телефоне.</string>
+    <string name="habit_list_pro">Pro</string>
+    <string name="habit_list_create">Создать</string>
+    <string name="habit_list_edit">Изменить</string>
+    <string name="habit_list_delete">Удалить</string>
+
+    <string name="schedule_off">Напоминания выкл.</string>
+    <string name="schedule_interval">Каждые %1$d ч (%2$d:00–%3$d:00)</string>
+
+    <string name="dialog_new_habit">Новая привычка</string>
+    <string name="dialog_edit_habit">Изменить привычку</string>
+    <string name="dialog_name_label">Название</string>
+    <string name="dialog_reminders_label">Напоминания</string>
+    <string name="dialog_mode_times">Время</string>
+    <string name="dialog_mode_interval">Интервал</string>
+    <string name="dialog_mode_off">Выкл</string>
+    <string name="dialog_times_hint">Несколько раз в день</string>
+    <string name="dialog_add_time">Добавить время</string>
+    <string name="dialog_interval_every">Каждые</string>
+    <string name="dialog_interval_hours">часов</string>
+    <string name="dialog_active_from">Активно с</string>
+    <string name="dialog_active_to">до</string>
+    <string name="dialog_hour_label">час</string>
+    <string name="dialog_off_hint">Напоминания отключены</string>
+    <string name="dialog_save">Сохранить</string>
+    <string name="dialog_cancel">Отмена</string>
+    <string name="dialog_delete_time">Удалить</string>
+
+    <string name="limit_title">Лимит бесплатной версии</string>
+    <string name="limit_message">В бесплатной версии можно создать не более 2 привычек. Оформите Pro, чтобы снять ограничение.</string>
+    <string name="limit_go_pro">Перейти на Pro</string>
+    <string name="limit_later">Позже</string>
+
+    <string name="delete_title">Удалить привычку?</string>
+    <string name="delete_message">«%1$s» и все её фото будут удалены с этого телефона без возможности восстановления.</string>
+    <string name="delete_confirm">Удалить</string>
+    <string name="delete_cancel">Отмена</string>
+
+    <string name="detail_add_photo">Добавить фото</string>
+    <string name="detail_add_another">Ещё фото (сегодня: %1$d)</string>
+    <string name="detail_empty_title">Здесь будут ваши фото.</string>
+    <string name="detail_empty_subtitle">Нажмите «Добавить фото», чтобы сделать первый снимок.</string>
+    <string name="detail_today_none">Сегодня ещё нет фото</string>
+    <string name="detail_today_count">Сегодня: %1$d фото</string>
+    <string name="detail_delete_photo">Удалить фото</string>
+
+    <string name="camera_permission_title">Нужен доступ к камере</string>
+    <string name="camera_permission_grant">Разрешить</string>
+    <string name="camera_note_hint">Краткая заметка (необязательно)</string>
+    <string name="camera_retake">Переснять</string>
+    <string name="camera_save">Сохранить</string>
+    <string name="camera_close">Закрыть</string>
+
+    <string name="paywall_title">Снимите ограничение</string>
+    <string name="paywall_bullets">• Безлимит привычек\n• Ваши фото остаются только на телефоне\n• Никакой рекламы и слежки</string>
+    <string name="paywall_subscribe">Подписка Pro (ежемесячно)</string>
+    <string name="paywall_lifetime">Купить навсегда (Lifetime)</string>
+    <string name="paywall_footer">Оплата проходит через Google Play. Приложение не имеет доступа к интернету и не передаёт ваши данные.</string>
+
+    <string name="notif_channel_name">Напоминания</string>
+    <string name="notif_title">Время для привычки</string>
+    <string name="notif_text">Не забудьте сделать фото: %1$s</string>
+
+    <string name="language_picker_title">Выберите язык</string>
+    <string name="language_picker_subtitle">Вы сможете изменить его позже в настройках приложения.</string>
+    <string name="language_picker_continue">Продолжить</string>
+    <string name="language_english">English</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_chinese">中文</string>
+</resources>
